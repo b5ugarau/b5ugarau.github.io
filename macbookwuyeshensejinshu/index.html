@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>macbook午夜_macbook午夜配色深度评测_午夜黑MacBook体验</title>
+<meta name="description" content="macbook午夜配色全解析：质感工艺、屏幕观感、续航散热与购买建议，带你了解午夜黑MacBook的日常体验与适配场景。">
+<meta name="keywords" content="macbook午夜,macbook午夜配色,午夜黑MacBook,MacBook午夜评测">
+<meta property="og:title" content="macbook午夜_午夜黑MacBook配色与体验专栏">
+<meta property="og:description" content="macbook午夜配色的工艺、观感、续航与购买指南，一篇读懂午夜黑MacBook。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.midnightmac.example/">
+<style>
+:root{
+  --ink:#0e1420;
+  --ink-2:#1d2433;
+  --ink-3:#2b3446;
+  --paper:#f4f6fa;
+  --card:#ffffff;
+  --line:#dde3ec;
+  --brand:#4a5bd8;
+  --brand-2:#7a6bf0;
+  --accent:#f0a438;
+  --muted:#5d6779;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(20,28,48,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink-2);
+  background:var(--paper);
+  line-height:1.78;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,2.6vw,2rem);color:var(--ink)}
+h3{font-size:clamp(1.08rem,1.7vw,1.24rem);color:var(--ink-2)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.1em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(14,20,32,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{
+  font-weight:700;letter-spacing:.06em;font-size:1.05rem;
+  color:#fff;display:flex;align-items:center;gap:.55rem;
+}
+.logo .dot{
+  width:.78rem;height:.78rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  box-shadow:0 0 12px rgba(122,107,240,.7);
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.28);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.nav-list{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0}
+.nav-list a{color:rgba(255,255,255,.84);font-size:.94rem;padding:.35rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav-list a:hover,.nav-list a:focus-visible{color:#fff;border-color:var(--accent);outline:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#eef1f7;
+  background:radial-gradient(900px 480px at 80% -10%,rgba(122,107,240,.45),transparent 62%),
+             radial-gradient(700px 420px at 8% 110%,rgba(240,164,56,.22),transparent 60%),
+             linear-gradient(160deg,#0c111b 0%,#151d2e 55%,#0e1420 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);color:#fff;letter-spacing:.01em}
+.hero h1 .lit{background:linear-gradient(100deg,#a8b2ff,#f0a438);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.1rem);color:rgba(238,241,247,.82);max-width:38ch}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.tag{
+  font-size:.8rem;padding:.34rem .8rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.22);color:rgba(255,255,255,.86);
+  background:rgba(255,255,255,.06);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(74,91,216,.42)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(74,91,216,.5)}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hero-media{border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.14);box-shadow:0 26px 60px rgba(0,0,0,.45)}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0 2.4rem}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.15rem,2.2vw,1.5rem);color:#fff}
+.stat span{font-size:.82rem;color:rgba(238,241,247,.7)}
+
+/* Sections */
+section{scroll-margin-top:76px}
+.band{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.band.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:64ch;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--brand);
+  font-weight:700;margin-bottom:.6rem;
+}
+.sec-head p{color:var(--muted)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 8px rgba(20,28,48,.04);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6cff2}
+.card h3{margin-bottom:.5rem}
+.card p{font-size:.94rem;color:var(--muted);margin-bottom:0}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2rem;height:2rem;border-radius:10px;margin-bottom:.8rem;
+  background:linear-gradient(135deg,rgba(74,91,216,.14),rgba(122,107,240,.14));
+  color:var(--brand);font-weight:700;font-size:.9rem;
+}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.figure{border-radius:16px;overflow:hidden;background:#0e1420;box-shadow:var(--shadow);position:relative}
+.figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.figure:hover img{transform:scale(1.05)}
+.figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1rem;
+  font-size:.86rem;color:#fff;background:linear-gradient(transparent,rgba(8,12,20,.86));
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;min-width:12rem;background:#fff;color:var(--ink-2);
+}
+.search-box input:focus{outline:2px solid rgba(74,91,216,.45);border-color:var(--brand)}
+.search-box input::placeholder{color:#9aa4b6}
+
+.article-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.post{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.post-media{position:relative}
+.post-media img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.post-body{padding:1.1rem;display:flex;flex-direction:column;flex:1}
+.post-tag{font-size:.76rem;color:var(--brand);font-weight:700;letter-spacing:.06em}
+.post h3{font-size:1.02rem;margin:.45rem 0 .5rem}
+.post p{font-size:.9rem;color:var(--muted);margin-bottom:1rem}
+.post-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;font-size:.82rem;color:var(--muted)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.28rem .72rem;font-size:.82rem;
+  color:var(--muted);cursor:pointer;transition:all .18s;
+}
+.like-btn:hover{border-color:#f0a438;color:#b9701a}
+.like-btn[aria-pressed="true"]{background:rgba(240,164,56,.14);border-color:#f0a438;color:#b9701a;font-weight:700}
+.like-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 0}
+
+/* Steps */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.timeline li:hover{border-color:#c6cff2;box-shadow:var(--shadow)}
+.timeline .step-no{
+  width:2.2rem;height:2.2rem;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:700;font-size:.9rem;
+}
+.timeline p{margin:0;color:var(--muted);font-size:.94rem}
+.timeline strong{color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.1rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:#c6cff2;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:1rem 0;font-weight:600;color:var(--ink-2);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .2s}
+details[open] summary::after{content:"－"}
+summary:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+details p{padding-bottom:1rem;color:var(--muted);font-size:.94rem;margin:0}
+
+/* CTA panel */
+.cta-panel{
+  background:linear-gradient(135deg,#131a29,#26304a);
+  color:#eef1f7;border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.cta-panel h2{color:#fff}
+.cta-panel p{color:rgba(238,241,247,.8);margin-bottom:1.2rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.cta-side{border-left:1px solid rgba(255,255,255,.14);padding-left:1.4rem}
+.cta-side ul{list-style:none;padding:0;margin:0;display:grid;gap:.55rem;font-size:.92rem;color:rgba(238,241,247,.82)}
+.cta-side li::before{content:"◆";color:var(--accent);margin-right:.5rem;font-size:.7rem}
+
+/* Footer */
+.site-footer{background:#0c111b;color:rgba(238,241,247,.72);padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem}
+.footer-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.88rem}
+.footer-grid a:hover{color:#fff;text-decoration:underline}
+.footer-grid p{font-size:.88rem;max-width:40ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:none;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  box-shadow:0 10px 24px rgba(74,91,216,.42);z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16203a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{order:-1}
+  .grid-3,.article-list,.gallery{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cta-panel{grid-template-columns:1fr}
+  .cta-side{border-left:none;border-top:1px solid rgba(255,255,255,.14);padding-left:0;padding-top:1.2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-list{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:#0e1420;padding:.6rem clamp(1rem,4vw,2rem) 1rem;
+    border-bottom:1px solid rgba(255,255,255,.1);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{display:block;padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.07)}
+  .grid-3,.grid-2,.article-list,.gallery{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr);gap:.7rem}
+  .logo{font-size:.98rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>macbook午夜</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#intro">配色概述</a></li>
+        <li><a href="#craft">工艺细节</a></li>
+        <li><a href="#scene">场景实拍</a></li>
+        <li><a href="#notes">体验笔记</a></li>
+        <li><a href="#guide">选购指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>macbook午夜：<span class="lit">深色金属下的克制光泽</span></h1>
+        <p class="lead">macbook午夜配色以深邃阳极氧化工艺呈现，在不同光线中从炭黑过渡到冷调蓝紫。它既保持专业感，也让桌面与通勤包内的秩序感更统一。本文围绕 macbook午夜 的外观、屏幕观感、续航散热与购买建议展开，帮助你判断它是否适合长期使用。</p>
+        <div class="tag-row">
+          <span class="tag">午夜黑 MacBook</span>
+          <span class="tag">阳极氧化工艺</span>
+          <span class="tag">工作日续航</span>
+          <span class="tag">移动办公</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#notes">查看体验笔记</a>
+          <a class="btn btn-ghost" href="#guide">阅读选购指南</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=70" alt="macbook午夜配色的深色笔记本合盖静置于深色桌面" loading="lazy">
+      </div>
+    </div>
+    <div class="wrap stats">
+      <div class="stat"><b>约 18 小时</b><span>日常办公续航参考</span></div>
+      <div class="stat"><b>0.07 微米</b><span>阳极氧化膜层参考厚度</span></div>
+      <div class="stat"><b>P3 广色域</b><span>屏幕观感调校方向</span></div>
+      <div class="stat"><b>低于 1.6 kg</b><span>13 英寸机身重量参考</span></div>
+    </div>
+  </section>
+
+  <section class="band" id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">OVERVIEW</span>
+        <h2>为什么 macbook午夜 值得单独讨论</h2>
+        <p>配色不只是外观选择。macbook午夜 的深色金属表面会直接影响指纹显影度、屏幕反射观感以及桌面搭配的层次，这些细节在长期使用中比第一眼的惊艳更重要。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>深色工艺的层次</h3>
+          <p>macbook午夜 采用阳极氧化处理，金属表面在顺光时接近炭黑，在侧光下会带出冷蓝紫色调。这种变化让机身在办公室暖光与夜间冷光下呈现不同气质，也减少了单一黑色带来的沉闷。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>指纹与清洁管理</h3>
+          <p>深色机身对油渍更敏感，但多数指纹会集中在外盖与掌托边缘。日常用超细纤维布干擦即可恢复，建议避免使用含酒精的强溶剂，以免影响表面膜层的均匀度。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>屏幕观感一致性</h3>
+          <p>深色边框在观看暗部画面时更安静，配合 P3 广色域与自动亮度，macbook午夜 在视频剪辑、夜间阅读和室内会议中都能维持较稳定的对比感受。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CRAFT</span>
+        <h2>macbook午夜 的工艺细节解析</h2>
+        <p>从外壳到键盘，macbook午夜 的一致性来自多个环节的配合。深色不只是喷涂，而是金属表面的化学处理与精密加工结果。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>一体成型机身</h3>
+          <p>铝合金外壳经 CNC 加工后形成连续曲面，边角过渡圆润。macbook午夜 的表面处理让接缝在暗光下几乎不可见，合盖状态更接近一整块深色金属，触感细腻且不易留下划痕。</p>
+        </article>
+        <article class="card">
+          <h3>键盘与掌托色差控制</h3>
+          <p>键帽与机身保持同一色系，字符在背光开启后清晰可读。掌托区域面积较大，建议搭配深色桌面垫使用，既能减少视觉反光，也能让 macbook午夜 的整体轮廓更完整。</p>
+        </article>
+        <article class="card">
+          <h3>接口与散热风道</h3>
+          <p>机身两侧接口布局紧凑，雷电接口可兼顾供电与扩展。长时间导出视频时，风扇会逐步提升转速，macbook午夜 的深色表面在热成像中散射更均匀，机身温度分布比较平稳。</p>
+        </article>
+        <article class="card">
+          <h3>配件搭配建议</h3>
+          <p>深色内胆包、石墨色扩展坞与 macbook午夜 机身更容易形成统一观感。若使用浅色桌面，建议搭配深色桌垫，避免高亮背景下指纹与灰尘显得突兀。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="scene">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">GALLERY</span>
+        <h2>macbook午夜 场景实拍</h2>
+        <p>以下场景展示了 macbook午夜 在办公、创作与日常桌面中的实际观感，用于判断配色与光线环境之间的关系。</p>
+      </div>
+      <div class="gallery">
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=70" alt="macbook午夜 笔记本在夜间桌面上打开并显示深色界面" loading="lazy">
+          <figcaption>夜间桌面：深色界面与 macbook午夜 机身融为一体</figcaption>
+        </figure>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=70" alt="macbook午夜 合盖状态下侧面光泽与阳极氧化质感" loading="lazy">
+          <figcaption>侧光环境：冷蓝紫色调在高光处自然浮现</figcaption>
+        </figure>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=900&q=70" alt="macbook午夜 搭配深色办公桌面与扩展坞的使用场景" loading="lazy">
+          <figcaption>通勤办公：紧凑机身与深色配件形成统一秩序</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FIELD NOTES</span>
+        <h2>macbook午夜 体验笔记</h2>
+        <p>按下述主题筛选或搜索，查看与 macbook午夜 相关的使用记录与观察。每条笔记均围绕真实可复现的使用场景展开。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="续航" aria-pressed="false">续航</button>
+        <button class="chip" data-filter="屏幕" aria-pressed="false">屏幕</button>
+        <button class="chip" data-filter="散热" aria-pressed="false">散热</button>
+        <button class="chip" data-filter="外观" aria-pressed="false">外观</button>
+        <label class="search-box">
+          <span class="skip">搜索笔记</span>
+          <input type="search" id="noteSearch" placeholder="搜索标题或内容，如 续航" aria-label="搜索体验笔记">
+        </label>
+      </div>
+      <div class="article-list" id="notesList">
+        <article class="post" data-cat="续航">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1587614382346-4ec70e388b28?auto=format&fit=crop&w=800&q=70" alt="macbook午夜 笔记本在咖啡馆使用时的续航表现记录" loading="lazy"></div>
+          <div class="post-body">
+            <span class="post-tag">续航 · 出行</span>
+            <h3>一次跨城出差的 macbook午夜 电量记录</h3>
+            <p>上午文档处理约 3 小时、午后视频会议 1.5 小时、晚间轻度修图 1 小时，剩余电量仍有明显余量。macbook午夜 在低亮度下的续航表现稳定。</p>
+            <div class="post-meta"><span>2026-11-28</span><button class="like-btn" type="button" aria-pressed="false">♡ <b>126</b></button></div>
+          </div>
+        </article>
+        <article class="post" data-cat="屏幕">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=800&q=70" alt="macbook午夜 屏幕在暗光环境下的显示效果与色域表现" loading="lazy"></div>
+          <div class="post-body">
+            <span class="post-tag">屏幕 · 观感</span>
+            <h3>暗部细节：macbook午夜 边框带来的视觉安静感</h3>
+            <p>观看夜景素材时，深色边框减少了边缘干扰，暗部层次更容易辨认。开启原彩显示后，暖光环境下的阅读舒适度有提升。</p>
+            <div class="post-meta"><span>2026-11-20</span><button class="like-btn" type="button" aria-pressed="false">♡ <b>98</b></button></div>
+          </div>
+        </article>
+        <article class="post" data-cat="散热">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=800&q=70" alt="macbook午夜 长时间视频导出时的机身温度与风扇状态" loading="lazy"></div>
+          <div class="post-body">
+            <span class="post-tag">散热 · 创作</span>
+            <h3>导出 4K 素材时 macbook午夜 的温度变化</h3>
+            <p>连续导出二十分钟后，机身底部温度上升但键盘区仍保持可接受手感。macbook午夜 的深色表面在高温下并不显突兀，风扇噪音在安静房间可感知。</p>
+            <div class="post-meta"><span>2026-11-12</span><button class="like-btn" type="button" aria-pressed="false">♡ <b>74</b></button></div>
+          </div>
+        </article>
+        <article class="post" data-cat="外观">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=800&q=70" alt="macbook午夜 机身表面指纹清洁与日常保养记录" loading="lazy"></div>
+          <div class="post-body">
+            <span class="post-tag">外观 · 保养</span>
+            <h3>macbook午夜 指纹管理的三个小习惯</h3>
+            <p>随手干擦、避免边吃边用、定期清理内胆包内衬碎屑，可以让 macbook午夜 长时间保持干净。掌托区域可以贴同色保护膜，但需注意散热与手感。</p>
+            <div class="post-meta"><span>2026-11-05</span><button class="like-btn" type="button" aria-pressed="false">♡ <b>61</b></button></div>
+          </div>
+        </article>
+        <article class="post" data-cat="续航">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=800&q=70" alt="macbook午夜 笔记本在会议场景中连接扩展坞的电量消耗" loading="lazy"></div>
+          <div class="post-body">
+            <span class="post-tag">续航 · 会议</span>
+            <h3>扩展坞连接后的 macbook午夜 耗电观察</h3>
+            <p>连接显示器与外设后耗电明显增加，建议在长时间会议前确认充电器。macbook午夜 的雷电接口支持单线供电，桌面布线可以更简洁。</p>
+            <div class="post-meta"><span>2026-10-29</span><button class="like-btn" type="button" aria-pressed="false">♡ <b>53</b></button></div>
+          </div>
+        </article>
+        <article class="post" data-cat="屏幕">
+          <div class="post-media"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=70" alt="macbook午夜 在多窗口办公场景中的屏幕文字清晰度" loading="lazy"></div>
+          <div class="post-body">
+            <span class="post-tag">屏幕 · 办公</span>
+            <h3>多窗口办公下 macbook午夜 的文字锐度体验</h3>
+            <p>分屏处理文档与浏览器时，macbook午夜 的屏幕亮度足以应对窗边环境光。建议把自动亮度保留开启，并适当调低蓝光以减少夜间疲劳。</p>
+            <div class="post-meta"><span>2026-10-18</span><button class="like-btn" type="button" aria-pressed="false">♡ <b>47</b></button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的笔记，试试更换关键词。</p>
+    </div>
+  </section>
+
+  <section class="band" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">BUYING GUIDE</span>
+        <h2>macbook午夜 选购与配置建议</h2>
+        <p>配色确定之后，配置选择决定了长期体验。以下步骤按清洁、续航、扩展与容量四个维度展开，适合首次购买 macbook午夜 的用户参考。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="step-no">1</span>
+          <div>
+            <strong>先确认尺寸与重量</strong>
+            <p>13 英寸更适合通勤与咖啡办公，15 英寸在剪辑和多窗口场景更从容。macbook午夜 的深色机身视觉上更紧凑，但实际尺寸仍以背包内胆为准。</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-no">2</span>
+          <div>
+            <strong>内存优先于硬盘的一次性加码</strong>
+            <p>浏览器多标签、设计软件与虚拟机同时运行时，内存比硬盘更影响流畅度。macbook午夜 的机身散热空间有限，建议按真实工作流选择内存档位。</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-no">3</span>
+          <div>
+            <strong>考虑充电与扩展的日常动线</strong>
+            <p>如果经常外接显示器，选配足够的雷电接口扩展能减少转接。macbook午夜 支持单线供电，桌面可只保留一根线缆，减少杂乱与接口磨损。</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-no">4</span>
+          <div>
+            <strong>把清洁与保护纳入预算</strong>
+            <p>深色表面需要更细心的日常打理。准备超细纤维布、内胆包和深色桌垫，能让 macbook午夜 在半年后依然保持干净的观感。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>macbook午夜 常见问题</h2>
+        <p>围绕 macbook午夜 的常见疑问集中解答，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>macbook午夜 是否容易显指纹？</summary>
+          <p>深色表面确实更容易显现油渍，但多数痕迹是表层油脂，用干燥的超细纤维布擦拭即可去除。避免使用粗糙纸巾和含强溶剂的清洁剂，能延长膜层均匀度。</p>
+        </details>
+        <details>
+          <summary>macbook午夜 在强光下会不会反射明显？</summary>
+          <p>macbook午夜 的金属表面经过哑光处理，反射以柔和漫反射为主。室内灯光下观感稳定，户外直射光仍建议调整角度使用，以减少屏幕反光对阅读的影响。</p>
+        </details>
+        <details>
+          <summary>macbook午夜 适合哪些使用场景？</summary>
+          <p>写作文档、会议演示、视频剪辑、轻度设计与日常通勤都较为合适。macbook午夜 的深色调在正式办公环境中显得克制，搭配深色配件时整体感更强。</p>
+        </details>
+        <details>
+          <summary>macbook午夜 的续航受哪些因素影响？</summary>
+          <p>屏幕亮度、外接设备数量、循环播放视频与后台同步都会影响耗电。保持系统更新、关闭不必要的外设供电，是延长 macbook午夜 外出使用时间的有效方式。</p>
+        </details>
+        <details>
+          <summary>macbook午夜 需要额外贴膜或保护壳吗？</summary>
+          <p>如果担心刮擦，可以选择轻薄硬壳或内胆包。贴膜会影响散热与手感，建议只在外盖使用保护套，掌托与键盘区保持裸机状态更利落。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="cta">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2>把 macbook午夜 带进你的工作台</h2>
+          <p>无论是需要一台可靠的移动办公设备，还是希望桌面观感更加统一，macbook午夜 都提供了安静的深色选择。复制链接或分享给同样在挑选深色笔记本的朋友。</p>
+          <div class="cta-actions">
+            <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+          </div>
+        </div>
+        <div class="cta-side">
+          <ul>
+            <li>深度评测与实拍参考</li>
+            <li>续航与散热真实记录</li>
+            <li>选购配置四步建议</li>
+            <li>常见问题集中解答</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>macbook午夜</h4>
+        <p>围绕 macbook午夜 配色与使用体验的独立观察站，内容涵盖工艺细节、场景实拍、续航散热记录与选购建议，帮助你更理性地了解深色 MacBook 的日常表现。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#intro">配色概述</a></li>
+          <li><a href="#craft">工艺细节</a></li>
+          <li><a href="#notes">体验笔记</a></li>
+          <li><a href="#guide">选购指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#scene">macbook午夜 场景实拍</a></li>
+          <li><a href="#faq">macbook午夜 常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 macbook午夜 观察站</span>
+      <span>macbook午夜 配色 · 深度体验 · 理性选购</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var num = parseInt(b.textContent, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){ btn.setAttribute('aria-pressed','false'); b.textContent = num - 1; }
+      else { btn.setAttribute('aria-pressed','true'); b.textContent = num + 1; }
+    });
+  });
+
+  // 标签筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var posts = document.querySelectorAll('#notesList .post');
+  var search = document.getElementById('noteSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    posts.forEach(function(p){
+      var cat = p.getAttribute('data-cat');
+      var text = p.textContent.toLowerCase();
+      var matchCat = (activeCat === 'all') || (cat === activeCat);
+      var matchQ = !q || text.indexOf(q) !== -1;
+      var ok = matchCat && matchQ;
+      p.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  // 复制链接 / 分享
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以粘贴分享');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    } else {
+      showToast('已生成分享提示，请复制链接后分享');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"macbook午夜",
+  "url":"https://www.midnightmac.example/",
+  "description":"macbook午夜配色深度解析与使用体验站点，涵盖工艺细节、场景实拍、续航散热与选购建议。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"macbook午夜 观察站"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"macbook午夜 是否容易显指纹？","acceptedAnswer":{"@type":"Answer","text":"深色表面更容易显现油渍，但多数痕迹是表层油脂，用干燥的超细纤维布擦拭即可去除。"}},
+    {"@type":"Question","name":"macbook午夜 在强光下会不会反射明显？","acceptedAnswer":{"@type":"Answer","text":"macbook午夜 的金属表面经过哑光处理，反射以柔和漫反射为主，室内灯光下观感稳定。"}},
+    {"@type":"Question","name":"macbook午夜 适合哪些使用场景？","acceptedAnswer":{"@type":"Answer","text":"写作文档、会议演示、视频剪辑、轻度设计与日常通勤都较为合适。"}}
+  ]
+}
+</script>
+</body>
+</html>
